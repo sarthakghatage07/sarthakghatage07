@@ -1,16 +1,34 @@
-## Hi there 👋
+# Hi, I'm Sarthak 👋
 
-<!--
-**sarthakghatage07/sarthakghatage07** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Aspiring AI/ML Engineer | Computer Science Engineering in Data Science Student
 
-Here are some ideas to get you started:
+I am passionate about Artificial Intelligence, Machine Learning, Deep Learning and building real-world technology solutions.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🚀 Technical Skills
+
+- **Languages:** Python, Java, JavaScript,CSS,Assembly,CPP
+- **AI/ML:** Scikit-learn, PyTorch, Machine Learning
+- **Generative AI:** LLMs, NLP, RAG
+- **Web Development:** React.js, FastAPI, Flask
+- **Tools:** Git, GitHub, VS Code, Jupyter Notebook
+
+### 💻 Featured Projects
+
+**1.Smart Clinic Management System
+-Smart 
+
+**2. AI Healthcare Chatbot**
+- AI-powered healthcare information assistant.
+- Technologies: Python, React.js, NLP, FastAPI.
+
+### 📚 Currently Learning
+- Advanced Machine Learning
+- Deep Learning with PyTorch
+- Generative AI and LLMs
+- Model Deployment and MLOps
+
+### 🤝 Connect With Me
+- LinkedIn: [Add your LinkedIn URL]
+- Email: [ghatagesarthak4@gmail.com]
+
+**Learning • Building • Innovating**
